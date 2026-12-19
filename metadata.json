@@ -1,0 +1,6 @@
+{
+  "name": "Oda Nobunaga — First Great Unifier of Japan",
+  "description": "Two-section editorial showcase of Oda Nobunaga featuring scroll-driven samurai armour assembly, WebGL chroma-keyed falling cherry petals, and clan biodata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
